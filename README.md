@@ -2,9 +2,23 @@
 
 What do users really say about the iPhone 17 Pro Max? This project collects user comments from GSMArena, cleans them and analyses their sentiment and topics with Python.
 
-## Results
+## Main findings
 
-74 relevant comments, posted between February and November 2026:
+- Opinions are split: half of the comments are positive, about one in three is negative.
+- Design is the most discussed topic, with as many positive as negative comments.
+- Battery drain after iOS updates is a recurring complaint.
+- The camera gets more praise than criticism.
+
+## Method
+
+1. Extract the comments from the saved web pages
+2. Clean and filter them
+3. Classify sentiment with VADER
+4. Group the comments by topic with keywords
+
+## Results in numbers
+
+Based on 74 relevant comments, posted between February and November 2026:
 
 | Sentiment | Comments | Share |
 |---|---|---|
@@ -26,13 +40,6 @@ What do users really say about the iPhone 17 Pro Max? This project collects user
 
 A comment can cover more than one topic, and neutral comments are only included in the total.
 
-**Main findings**
-
-- Opinions are split: half of the comments are positive, about one in three is negative.
-- Design is the most discussed topic, with as many positive as negative comments.
-- Battery drain after iOS updates is a recurring complaint.
-- The camera gets more praise than criticism.
-
 ## How the data was cleaned
 
 | Step | Comments left |
@@ -43,13 +50,6 @@ A comment can cover more than one topic, and neutral comments are only included 
 | Off-topic comments removed | 74 |
 
 Usernames, dates, links, ads and quoted replies were removed too.
-
-## Method
-
-1. Extract the comments from the saved web pages
-2. Clean and filter them
-3. Classify sentiment with VADER
-4. Group the comments by topic with keywords
 
 ## Limitations
 
