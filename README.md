@@ -26,7 +26,7 @@ Based on 74 relevant comments, posted between February and November 2026:
 | Neutral | 13 | 18% |
 | Negative | 24 | 32% |
 
-![Positive and negative comments by topic](topic_sentiment.png)
+![Positive and negative comments by topic](output/chart_aspects.png)
 
 | Topic | Comments | Positive | Negative |
 |---|---|---|---|
@@ -58,14 +58,19 @@ Usernames, dates, links, ads and quoted replies were removed too.
 
 ## Files
 
-The results above come from the second version of the analysis. The scripts and data in this repository are from the first version, which used a single page and less cleaning, so running them gives different numbers.
+- `build_corpus.py`: the whole analysis, from the saved pages to the charts
+- `output/02_final_corpus.csv`: the 74 comments with topic and sentiment
+- `output/03_aspect_counts.csv`: comments per topic
+- `output/chart_*.png`: charts for sentiment, topics and cleaning steps
 
-- `clean.py`, `clean2.py`: extract and clean the comments
-- `sentiment.py`: sentiment analysis with VADER
-- `insights.py`: keyword counts by topic
-- `raw.txt`, `comments.txt`, `keyword_counts.png`: data and chart of the first version
-- `topic_sentiment.png`: chart of the current results
+The saved GSMArena pages are not included because they contain usernames.
+
+## Run it
+
+1. `pip install -r requirements.txt`
+2. Save GSMArena opinion pages as `review 1.txt`, `review 2.txt` and so on, next to the script
+3. `python build_corpus.py`
 
 ## Tools
 
-Python, VADER, Matplotlib
+Python, pandas, VADER, Matplotlib
